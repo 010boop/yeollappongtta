@@ -1,0 +1,13 @@
+{
+ "version": "t19o",
+ "seq": 3,
+ "asset": "yeollappongtta.bin",
+ "sha256": "1b16baf078feb137fc3acc5bd4c641ab58accb96aaa46fb559f6ee5d685e4af9",
+ "binSha256": "6a50fbffa3a0f1ea58d71d8210b4943e4012f11625b0f489e45753a9d5e74b30",
+ "size": 11534390,
+ "data": [
+  "2.1.6.1"
+ ],
+ "kp": "2.4.18",
+ "notes": "게임 업데이트 감지 → 매크로 다시 적용 → 게임 켜기 (기본은 물어봄 · 체크하면 자동) · 업데이트를 저장소에서 바로 받음 (안 되면 릴리스)"
+}
