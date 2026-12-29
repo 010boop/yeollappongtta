@@ -1,13 +1,13 @@
 {
- "version": "t19o",
- "seq": 3,
+ "version": "t19p",
+ "seq": 4,
  "asset": "yeollappongtta.bin",
- "sha256": "1b16baf078feb137fc3acc5bd4c641ab58accb96aaa46fb559f6ee5d685e4af9",
- "binSha256": "6a50fbffa3a0f1ea58d71d8210b4943e4012f11625b0f489e45753a9d5e74b30",
- "size": 11534390,
+ "sha256": "08a6a826114ec5e896108e9a339bf3d0b7858caf6a8961bfc6cf7f8fb0a942e0",
+ "binSha256": "da9c88ff31ebe7624a157fbfb84967a44d50202c6d36a732c1fe983eb7ef3ff0",
+ "size": 11541495,
  "data": [
   "2.1.6.1"
  ],
  "kp": "2.4.18",
- "notes": "게임 업데이트 감지 → 매크로 다시 적용 → 게임 켜기 (기본은 물어봄 · 체크하면 자동) · 업데이트를 저장소에서 바로 받음 (안 되면 릴리스)"
+ "notes": "자리 복귀 중에도 타종 선제공격 · 파티원 공격 지원 (끝나면 다시 복귀) · 시작할 때 업데이트 확인 · 받은 뒤 「2. 자동판매 적용」을 눌러야 게임에 반영"
 }
