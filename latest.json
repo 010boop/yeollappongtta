@@ -1,13 +1,13 @@
 {
- "version": "t19z",
- "seq": 14,
+ "version": "t20a",
+ "seq": 15,
  "asset": "yeollappongtta.bin",
- "sha256": "666c78952c434eed481e51b107586eb210cf60f3120bb860f34ae5eee724691d",
- "binSha256": "61e9494a3348c3d3e69a54f9f54548ceeec954acb62149edf57e1bf3ed777546",
- "size": 11614296,
+ "sha256": "883ee4cad9ba1d9fa8ef2bde507dcc064cdc44dbc8860ddafe81aaa39e7398a3",
+ "binSha256": "8aa9f3228f9087288ff1b1d51b002363367575326137620b8307ef36211b3b54",
+ "size": 11619365,
  "data": [
   "2.1.6.1"
  ],
  "kp": "2.4.18",
- "notes": "일일 던전 바로 퇴장(파티 · 혼자) · 끝나면 사냥 자리 복귀 · 재접속 뒤 파티 다시 맺기 · 가입 허용 항상 끄기"
+ "notes": "장비 판매·보관 옵션마다 최소 급수 설정 (예: 행운 · 8급 이상)"
 }
