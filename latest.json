@@ -1,13 +1,13 @@
 {
- "version": "t20a",
- "seq": 15,
+ "version": "t20b",
+ "seq": 16,
  "asset": "yeollappongtta.bin",
- "sha256": "883ee4cad9ba1d9fa8ef2bde507dcc064cdc44dbc8860ddafe81aaa39e7398a3",
- "binSha256": "8aa9f3228f9087288ff1b1d51b002363367575326137620b8307ef36211b3b54",
- "size": 11619365,
+ "sha256": "b1e6380e3b19216ec9f3f21a9c303047c958b7d9d8c85b79e5f32418a93bde62",
+ "binSha256": "ea100958a4e08a598931aaa1559c7bf1918fe0a6eb8235fe145db38d4f4e368e",
+ "size": 11625122,
  "data": [
   "2.1.6.1"
  ],
  "kp": "2.4.18",
- "notes": "장비 판매·보관 옵션마다 최소 급수 설정 (예: 행운 · 8급 이상)"
+ "notes": "설정창을 열어 둬도 사냥 · 줍기 · 판매 · 교전 계속 (판매 규칙은 저장하면 적용)"
 }
